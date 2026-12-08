@@ -47,9 +47,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@aws-sdk/client-s3@npm:3.1185.0":
-  version: 3.1185.0
-  resolution: "@aws-sdk/client-s3@npm:3.1185.0"
+"@aws-sdk/client-s3@npm:3.1186.0":
+  version: 3.1186.0
+  resolution: "@aws-sdk/client-s3@npm:3.1186.0"
   dependencies:
     "@aws-sdk/checksums": "npm:^3.1002.8"
     "@aws-sdk/core": "npm:^3.981.3"
@@ -62,7 +62,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.21.0"
     tslib: "npm:^2.6.2"
-  checksum: 10/6fc45f5b23fea6652e5cfcc66d2b0ea098712c9cc103041c9d88f4de5c663d51a334548f2d08d70c21edd8ae3fecc5b3cf44e19c50ffdf6ba0393ac6cf766798
+  checksum: 10/bb7ba633f18b1bdf4c6f90b9e1ec68110e537a023bfaa260a6af9f7b45b101cc053f1f09135adedb4581dae3e08fabf2f14fa383943481ef35ba6f45d7f355c7
   languageName: node
   linkType: hard
 
@@ -12860,7 +12860,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "morrisoncole.co.uk@workspace:."
   dependencies:
-    "@aws-sdk/client-s3": "npm:3.1185.0"
+    "@aws-sdk/client-s3": "npm:3.1186.0"
     "@aws-sdk/credential-provider-node": "npm:3.972.101"
     "@babel/runtime": "npm:8.1.5"
     "@emotion/cache": "npm:11.14.0"
