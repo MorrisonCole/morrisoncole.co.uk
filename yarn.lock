@@ -5142,10 +5142,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"anser@npm:2.3.6":
-  version: 2.3.6
-  resolution: "anser@npm:2.3.6"
-  checksum: 10/a6bdefb226718c2f44fd32d6c86084c2e571677edf7a469db7e2a4a87a13130f5305aeb6a1422fc6f323a6aae41f8f7db994b357f76dbd19b732eef4742ce429
+"anser@npm:2.4.0":
+  version: 2.4.0
+  resolution: "anser@npm:2.4.0"
+  checksum: 10/89bec9378dcca4d3e6d6db3f3df953b2b03001cbde9029c828f2ba51353a57d9d172eb8d9d9ddd47355e93638881338179781246a43c884f92dcc55a9d4d7f73
   languageName: node
   linkType: hard
 
@@ -12881,7 +12881,7 @@ __metadata:
     "@types/react": "npm:19.3.3"
     "@typescript-eslint/eslint-plugin": "npm:8.75.0"
     "@typescript-eslint/parser": "npm:8.75.0"
-    anser: "npm:2.3.6"
+    anser: "npm:2.4.0"
     axios: "npm:1.22.0"
     css: "npm:3.0.0"
     css.escape: "npm:1.5.1"
