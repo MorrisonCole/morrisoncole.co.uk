@@ -1804,10 +1804,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/runtime@npm:8.1.5":
-  version: 8.1.5
-  resolution: "@babel/runtime@npm:8.1.5"
-  checksum: 10/7d7dea01c97c2ea27dbeeb6b786ff80d5208e10332e2a49878b70b6ba6ddc9acf22631c7b89fd0e18a02c757dd69eda101d5b6ffc72f76355533fcb05e918112
+"@babel/runtime@npm:8.1.7":
+  version: 8.1.7
+  resolution: "@babel/runtime@npm:8.1.7"
+  checksum: 10/320e350e498f5da097673fa1b5c4cdbf6b93e5cb536b6b50e4c1758a36aa6a30a50fd8e85f2c2b26353cff67e44e5f25a567db9aa54587a5df912c4d4f49de46
   languageName: node
   linkType: hard
 
@@ -12871,7 +12871,7 @@ __metadata:
   dependencies:
     "@aws-sdk/client-s3": "npm:3.1189.0"
     "@aws-sdk/credential-provider-node": "npm:3.972.102"
-    "@babel/runtime": "npm:8.1.5"
+    "@babel/runtime": "npm:8.1.7"
     "@emotion/cache": "npm:11.14.0"
     "@emotion/react": "npm:11.14.0"
     "@emotion/server": "npm:11.11.0"
