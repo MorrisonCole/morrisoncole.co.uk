@@ -60,7 +60,7 @@
     "@types/mdx-js__react": "2.0.0",
     "@types/node": "26.6.12",
     "@types/prettier": "3.0.0",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@typescript-eslint/eslint-plugin": "8.75.0",
     "@typescript-eslint/parser": "8.75.0",
     "axios": "1.22.0",
@@ -76,7 +76,7 @@
     "typescript": "6.0.3"
   },
   "resolutions": {
-    "@types/react": "19.3.3"
+    "@types/react": "19.3.4"
   },
   "homepage": "https://github.com/MorrisonCole/morrisoncole.co.uk#readme",
   "keywords": [
